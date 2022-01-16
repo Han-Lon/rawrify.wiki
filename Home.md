@@ -1,0 +1,41 @@
+Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
+    
+          ___           ___           ___           ___                       ___
+         /\  \         /\  \         /\  \         /\  \                     /\__\
+        /::\  \       /::\  \       _\:\  \       /::\  \       ___         /:/ _/_         ___
+       /:/\:\__\     /:/\:\  \     /\ \:\  \     /:/\:\__\     /\__\       /:/ /\__\       /|  |
+      /:/ /:/  /    /:/ /::\  \   _\:\ \:\  \   /:/ /:/  /    /:/__/      /:/ /:/  /      |:|  |
+     /:/_/:/__/___ /:/_/:/\:\__\ /\ \:\ \:\__\ /:/_/:/__/___ /::\  \     /:/_/:/  /       |:|  |
+     \:\/:::::/  / \:\/:/  \/__/ \:\ \:\/:/  / \:\/:::::/  / \/\:\  \__  \:\/:/  /      __|:|__|
+      \::/~~/~~~~   \::/__/       \:\ \::/  /   \::/~~/~~~~   ~~\:\/\__\  \::/__/      /::::\  \
+       \:\~~\        \:\  \        \:\/:/  /     \:\~~\          \::/  /   \:\  \      ~~~~\:\  \
+        \:\__\        \:\__\        \::/  /       \:\__\         /:/  /     \:\__\          \:\__\
+         \/__/         \/__/         \/__/         \/__/         \/__/       \/__/           \/__/
+
+
+## What can it do? (Current State)
+- Retrieve your public IPv4 or IPv6 address
+- Quickly encode or decode text and files as Base64 strings
+- Retrieve your current user agent
+
+## How do I use it?
+### IPv4, IPv6, and user-agent lookup
+- IPv4 - https://ipv4.rawrify.com/
+  - e.g. ```curl https://ipv4.rawrify.com/```
+- IPv6 - https://ipv6.rawrify.com/
+  - e.g. ```curl https://ipv6.rawrify.com/```
+- User Agent - https://www.rawrify.com/user-agent/
+  - e.g. ```curl https://www.rawrify.com/user-agent/```
+
+### Base64 Encoding/Decoding
+- Two methods, using GET with URL parameters or POST with form data
+- GET method (~10 KB size limit, less secure)
+  - Encoding ```curl https://www.rawrify.com/base64?encode=TEST_STRING```
+  - Decoding ```curl curl https://www.rawrify.com/base64?decode=BASE64_STRING```
+- POST method (~10 MB size limit, more secure)
+  - Encoding
+    - string: ```curl -X POST -F "encode=TEST_STRING" https://www.rawrify.com/base64```
+    - file: ```curl -X POST -F "encode=@/home/path/to/file" https://www.rawrify.com/base64```
+  - Decoding
+    - string: ```curl -X POST -F "decode=BASE64_STRING" https://www.rawrify.com/base64```
+    - file: ```curl -X POST -F "decode=@/home/path/to/base64file" https://www.rawrify.com/base64```
