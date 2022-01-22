@@ -23,9 +23,11 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 ## How do I use it?
 ### IPv4, IPv6, and user-agent lookup
 - IPv4 - https://ipv4.rawrify.com/ip
+  - Note the **"ipv4"** subdomain in the above URL
   - e.g. curl ```curl https://ipv4.rawrify.com/ip```
   - e.g. Powershell ```Invoke-RestMethod -Uri https://ipv4.rawrify.com/ip```
 - IPv6 - https://ipv6.rawrify.com/ip
+  - Note the **"ipv6"** subdomain in the above URL
   - e.g. curl ```curl https://ipv6.rawrify.com/ip```
   - e.g. Powershell ```Invoke-RestMethod -Uri https://ipv6.rawrify.com/ip```
 - User Agent - https://www.rawrify.com/user-agent/
