@@ -17,6 +17,8 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 - Retrieve your public IPv4 or IPv6 address
 - Quickly encode or decode text and files as Base64 strings
 - Retrieve your current user agent
+- Retrieve the temperature for a location given latitude and longitude coordinates
+  - Only supports Fahrenheit for now, but planning to implement Celsius later!
 
 ## How do I use it?
 ### IPv4, IPv6, and user-agent lookup
