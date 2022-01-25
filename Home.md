@@ -36,10 +36,10 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 
 ### Base64 Encoding/Decoding
 - Two methods, using GET with URL parameters or POST with form data
-- GET method (~10 KB size limit, less secure)
+- GET method (~10 KB size limit, less secure, good for small strings)
   - Encoding ```curl https://www.rawrify.com/base64?encode=TEST_STRING```
   - Decoding ```curl curl https://www.rawrify.com/base64?decode=BASE64_STRING```
-- POST method (~10 MB size limit, more secure)
+- POST method (~10 MB size limit, more secure, great for files)
   - Encoding
     - string: ```curl -X POST -F "encode=TEST_STRING" https://www.rawrify.com/base64```
     - file: ```curl -X POST -F "encode=@/home/path/to/file" https://www.rawrify.com/base64```
