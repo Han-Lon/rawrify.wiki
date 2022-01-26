@@ -50,5 +50,5 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 ### Temperature Lookup
 - You'll need the latitude and longitude of your desired location (try using [this resource from Google](https://developers.google.com/maps/documentation/geocoding/overview))
 - Service provided via weather.gov
-- Example request: ```curl https://www.rawrify.com/temperature?latitude=38.8894&longitude=-77.0352```
+- Example request: ```curl "https://www.rawrify.com/temperature?latitude=38.8894&longitude=-77.0352"```
 - Example response: ```24F```
