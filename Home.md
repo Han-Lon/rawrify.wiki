@@ -16,6 +16,8 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 ## What can it do? (Current State)
 - Retrieve your public IPv4 or IPv6 address
 - Quickly encode or decode text and files as Base64 strings
+- [Encrypt and decrypt files, strings, and other data](https://github.com/Han-Lon/rawrify/wiki/Symmetric-Encryption-Decryption)
+- [Perform advanced location lookup using your public IP address](https://github.com/Han-Lon/rawrify/wiki/%22WhoAmI%22-Identity-Functions)
 - Retrieve your current user agent
 - Retrieve the temperature for a location given latitude and longitude coordinates
   - Only supports Fahrenheit for now, but planning to implement Celsius later!
@@ -33,6 +35,13 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 - User Agent - https://user-agent.rawrify.com/user-agent
   - Note the **user-agent** subdomain in the above URL as well as the /user-agent path
   - e.g. ```curl https://user-agent.rawrify.com/user-agent```
+
+### Encryption/Decryption
+- For symmetric encryption, [refer to this wiki](https://github.com/Han-Lon/rawrify/wiki/Symmetric-Encryption-Decryption)
+- Asymmetric encryption is planned but not yet implemented
+
+### Location Lookup
+- [Refer to this section of the wiki](https://github.com/Han-Lon/rawrify/wiki/%22WhoAmI%22-Identity-Functions)
 
 ### Base64 Encoding/Decoding
 - Two methods, using GET with URL parameters or POST with form data
