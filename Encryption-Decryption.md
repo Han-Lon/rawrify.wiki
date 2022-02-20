@@ -13,7 +13,8 @@
 
 ## Encryption and Decryption with Rawrify
 
-### NOT YET RELEASED -- this is slated for the 0.2 release
+### Notes
+- Maximum payload size of ~10 MB (this is an AWS API Gateway hard limitation)
 
 ### How to Use
 - On a Linux/Mac machine with [OpenSSL](https://www.openssl.org/source/) installed:
