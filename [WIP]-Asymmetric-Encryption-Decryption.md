@@ -15,10 +15,12 @@
 
 ### Notes
 - Maximum payload size of ~10 MB (this is an AWS API Gateway hard limitation)
+  - In reality, with the way I have timeouts set, you will likely see timeout issues with files up to ~1 MB in size (depending on your internet connection)
 
 ### How Is My Data Encrypted?
-Like the symmetric encryption functions, the asymmetric encryption/decryption functionality uses the Python Cryptography library. 
+Due to [size and efficiency limitations of RSA asymmetric encryption](https://security.stackexchange.com/questions/33434/rsa-maximum-bytes-to-encrypt-comparison-to-aes-in-terms-of-security), the asymmetric encryption functionality uses the well-established principle of hybrid encryption. What this means is a random symmetric encryption key is generated, that symmetric key is used to encrypt the user-supplied data in AES-CBC, then the symmetric key is encrypted using the user-supplied public key.
 
+The Python Cryptography library is used for all encryption procedures.
 
 ### How to use
 - On a Linux/Mac machine with [OpenSSL](https://www.openssl.org/source/) installed:
