@@ -14,7 +14,7 @@
 ## Asymmetric Encryption/Decryption with Rawrify
 
 ### Notes
-Maximum payload size of ~10 MB (this is an AWS API Gateway hard limitation)
+- Maximum payload size of ~10 MB (this is an AWS API Gateway hard limitation)
 
 ### How Is My Data Encrypted?
 Like the symmetric encryption functions, the asymmetric encryption/decryption functionality uses the Python Cryptography library. 
