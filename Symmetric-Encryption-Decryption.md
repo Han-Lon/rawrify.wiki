@@ -15,7 +15,6 @@
 
 ### Notes
 - Maximum payload size of ~10 MB (this is an AWS API Gateway hard limitation)
-- Binary files (e.g. .jpg, .png) are a little wonky at the moment. I'm working on a hotfix for them, check the Issues section of the project
 
 ### How Is My Data Encrypted?
 - Behind the scenes, Rawrify uses the Python Cryptography library, specifically its Fernet submodule. Fernet is essentially [AES-128 encryption in CBC mode](https://github.com/fernet/spec/blob/master/Spec.md). People much smarter than I [have great debates](https://crypto.stackexchange.com/a/77002) on AES-128 vs AES-256 [and how strong AES-128 still is.](https://crypto.stackexchange.com/a/76746) 
