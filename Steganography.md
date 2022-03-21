@@ -22,6 +22,8 @@ Broadly speaking, Steganography is simply hiding a secret within something that 
 
 [Portswigger has a great writeup on Steganography](https://portswigger.net/daily-swig/what-is-steganography-a-complete-guide-to-the-ancient-art-of-concealing-messages)
 
+Steganography by itself is NOT encryption-- the data within can still be retrieved by someone who knows it's there. Steganography can be combined with encryption (encrypt plaintext data -> package encrypted data into image using steganography) for added security.
+
 ### How To Use
 - Embedding
   - Supply three form elements in a POST request-- an "image" pointing to the image file to embed into, a "body" with the data to embed, and a "format" to specify the image file format (not needed if using jpg format) -> `curl -X POST -F "image=@original_image.png" -F "body=Test message" -F "format=png" https://www.rawrify.com/steg-embed > embedded_image.png`
