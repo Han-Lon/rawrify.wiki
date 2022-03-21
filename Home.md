@@ -17,7 +17,7 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 - Retrieve your public IPv4 or IPv6 address
 - Quickly encode or decode text and files as Base64 strings
 - Encrypt and decrypt files, strings, and other data using symmetric encryption or asymmetric encryption
-- Embed messages/data inconspicuously into image files (and retrieve it!)
+- Embed messages/data inconspicuously into image files (and retrieve it!) using Steganography
 - Perform advanced location lookup using your public IP address
 - Retrieve your current user agent
 - Retrieve the temperature for a location given latitude and longitude coordinates
