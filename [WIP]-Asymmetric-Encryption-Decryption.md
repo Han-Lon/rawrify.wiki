@@ -31,5 +31,5 @@ The Python Cryptography library is used for all encryption procedures.
   - Send encryption request using two form elements, a PUBLIC key and a body (message to be encrypted) -> `curl -X POST -F "key=@rawrify-test-public-key" -F "body=TEST MESSAGE" https://www.rawrify.com/asymmetric-encrypt`
   - Save this output to a file or variable for later use
 - Decryption
-  - Send the decryption request, supplying the PRIVATE key within the key field -> `curl -X POST -F "key=@rawrify-test-private-key" -F "body=$CIPHERTEXT" https://www.rawrify.com/decrypt`
+  - Send the decryption request, supplying the PRIVATE key within the key field -> `curl -X POST -F "key=@rawrify-test-private-key" -F "body=$CIPHERTEXT" https://www.rawrify.com/asymmetric-decrypt`
     - Please note I have specified a `$CIPHERTEXT` variable above as a placeholder for an encrypted message. 
