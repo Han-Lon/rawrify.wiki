@@ -16,11 +16,9 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 ## What can it do? (Current State)
 - Retrieve your public IPv4 or IPv6 address
 - Quickly encode or decode text and files as Base64 strings
-- Encrypt and decrypt files, strings, and other data using...
-  - [symmetric encryption](https://github.com/Han-Lon/rawrify/wiki/Symmetric-Encryption-Decryption)
-  - [asymmetric encryption](https://github.com/Han-Lon/rawrify/wiki/Asymmetric-Encryption-Decryption)
-- [Embed messages/data inconspicuously into image files (and retrieve it!)](https://github.com/Han-Lon/rawrify/wiki/Steganography)
-- [Perform advanced location lookup using your public IP address](https://github.com/Han-Lon/rawrify/wiki/%22WhoAmI%22-Identity-Functions)
+- Encrypt and decrypt files, strings, and other data using symmetric encryption or asymmetric encryption
+- Embed messages/data inconspicuously into image files (and retrieve it!)
+- Perform advanced location lookup using your public IP address
 - Retrieve your current user agent
 - Retrieve the temperature for a location given latitude and longitude coordinates
   - Only supports Fahrenheit for now, but planning to implement Celsius later!
@@ -41,7 +39,10 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 
 ### Encryption/Decryption
 - For symmetric encryption, [refer to this wiki](https://github.com/Han-Lon/rawrify/wiki/Symmetric-Encryption-Decryption)
-- Asymmetric encryption is planned but not yet implemented
+- Asymmetric encryption, [refer to this wiki](https://github.com/Han-Lon/rawrify/wiki/Asymmetric-Encryption-Decryption)
+
+### Steganography
+- [Refer to this wiki](https://github.com/Han-Lon/rawrify/wiki/Steganography) for both embedding and retrieval
 
 ### Location Lookup
 - [Refer to this section of the wiki](https://github.com/Han-Lon/rawrify/wiki/%22WhoAmI%22-Identity-Functions)
