@@ -16,7 +16,10 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 ## What can it do? (Current State)
 - Retrieve your public IPv4 or IPv6 address
 - Quickly encode or decode text and files as Base64 strings
-- [Encrypt and decrypt files, strings, and other data](https://github.com/Han-Lon/rawrify/wiki/Symmetric-Encryption-Decryption)
+- Encrypt and decrypt files, strings, and other data using...
+  - [symmetric encryption](https://github.com/Han-Lon/rawrify/wiki/Symmetric-Encryption-Decryption)
+  - [asymmetric encryption](https://github.com/Han-Lon/rawrify/wiki/Asymmetric-Encryption-Decryption)
+- [Embed messages/data inconspicuously into image files (and retrieve it!)](https://github.com/Han-Lon/rawrify/wiki/Steganography)
 - [Perform advanced location lookup using your public IP address](https://github.com/Han-Lon/rawrify/wiki/%22WhoAmI%22-Identity-Functions)
 - Retrieve your current user agent
 - Retrieve the temperature for a location given latitude and longitude coordinates
