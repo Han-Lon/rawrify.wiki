@@ -22,6 +22,9 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 - Retrieve your current user agent
 - Retrieve the temperature for a location given latitude and longitude coordinates
   - Only supports Fahrenheit for now, but planning to implement Celsius later!
+- Get current time in UTC, Unix epoch (in seconds), or for a specific timezone
+- Compare two timezones for differences in hours (e.g. CST is 2 hours ahead of PST)
+
 
 ## How do I use it?
 ### IPv4, IPv6, and user-agent lookup
@@ -65,3 +68,6 @@ Welcome to the Rawrify wiki! Learn what Rawrify can do and how to use it.
 - Service provided via weather.gov
 - Example request: ```curl "https://www.rawrify.com/temperature?latitude=38.8894&longitude=-77.0352"```
 - Example response: ```24F```
+
+### Time Functionality
+- [Refer to the wiki](https://github.com/Han-Lon/rawrify/wiki/Time-Functionality)
